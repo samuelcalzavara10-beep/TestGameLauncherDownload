@@ -1,10 +1,18 @@
 [
 	{
 		"id": "game_1",
-		"name": "The Mayhen's Curse 1.0.13 [DEMO]",
+		"name": "The Mayhen's Curse",
 		"description": " No description ",
-		"version": "1.0.13",
+		"version": "1.0.13 [DEMO/BETA]",
 		"downloadUrl": "https://github.com/samuelcalzavara10-beep/TestGameLauncherDownload/releases/download/v1.0.13/TMC.Demo.1.0.13.zip",
 		"exeName": "The Mayhen's Curse Demo.exe"
+	}
+	{
+		"id": "game_2",
+		"name": "Yandere Simulator",
+		"description": " No description ",
+		"version": "DEMO",
+		"downloadUrl": "https://download2432.mediafire.com/4deesvjdkvagYB2X-5cE3ojr2oot4xiCUKf-uYbkbmLRzE30RCEt4irgbTscN7jiqSIV1x4FXXz431_5mfvqcn4QRUmWGaR4x_nZiixnc6EqvL4EcjXom-NHYWRxeTPVJdKD1TElTRWRZwg_NinMvfg3lgDpKrZMTBdtVqQwqkPrGA/viciqzzv01kna3q/YandereSimulator.zip",
+		"exeName": "Yandere Simulator.exe"
 	}
 ]
